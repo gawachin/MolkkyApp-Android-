@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">モルック</string>
+
+    <string name="confirm">決定</string>
+    <string name="back">戻る</string>
+    <string name="add">追加</string>
+    <string name="next">次へ</string>
+    <string name="start">ゲーム開始</string>
+
+    <string name="individual_match">個人戦</string>
+    <string name="team_match">チーム戦</string>
+    <string name="player_name">プレイヤー名</string>
+    <string name="player_list">"  プレイヤーリスト"</string>
+    <string name="enter_team_name">チーム名を入力</string>
+    <string name="enter_new_player">新規プレイヤーを入力</string>
+    <string name="add_new_player">新規プレイヤーを追加</string>
+    <string name="disqualified_3mistakes">3回ミスした場合失格</string>
+    <string name="add_player_history">"  プレイヤー履歴から選択して追加"</string>
+    <string name="go_setting">ゲーム設定へ進む</string>
+
+
+
+    <string name="edit">編集</string>
+    <string name="done">完了</string>
+    <string name="foul">ファウル</string>
+    <string name="shuffle">シャッフル</string>
+    <string name="player_shuffle_changes">プレイヤー（シャッフルで順番が変わります）</string>
+    <string name="team_player_shuffle_changes">チーム/プレイヤーの並び替え・削除</string>
+    <string name="select_teams">チーム数を選択してください</string>
+
+    <string name="select_team_player_name">"  %1$dチーム目のチーム名"</string>
+    <string name="team_count">"チーム%1$d"</string>
+    <string name="start_team">"%1$dチーム"</string>
+    <string name="team_name">チーム名:%1$s</string>
+
+    <string name="team_display">チーム:%1$s</string>
+    <string name="win_point">勝利得点数</string>
+    <string name="over_point">超過時に戻るポイント数</string>
+
+    <string name="game_result">ゲーム結果</string>
+    <string name="game_nth_finished">第%1$dゲーム終了</string>
+    <string name="draw">引き分け</string>
+    <string name="winner_is">勝者は%1$s</string>
+    <string name="point_header">得点</string>
+    <string name="total_header">合計点</string>
+    <string name="game_nth">第%1$dゲーム</string>
+    <string name="game_nth_score">第%1$dゲーム:%2$s</string>
+    <string name="result_game_count">第%1$dゲーム: %2$s</string>
+
+    <string name="continue_game">ゲームを続ける</string>
+    <string name="record_and_exit">記録して終了</string>
+    <string name="exit_without_record">記録せず終了</string>
+    <string name="share_result">結果をシェア</string>
+
+    <string name="share_text_draw">第%1$dゲーム終了！\n結果は引き分けでした。</string>
+    <string name="share_text_winner">第%1$dゲーム終了！\n勝者は%2$s！\n\n</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Molkky</string>
+
+    <string name="confirm">Confirm</string>
+    <string name="back">Back</string>
+    <string name="add">Add</string>
+    <string name="next">Next</string>
+    <string name="start">Start</string>
+
+    <string name="individual_match">Individual Match</string>
+    <string name="team_match">Team Match</string>
+    <string name="player_name">Player Name</string>
+    <string name="player_list">"    Player List"</string>
+    <string name="enter_team_name">Enter team name</string>
+    <string name="enter_new_player">Enter new player</string>
+    <string name="add_new_player">Add ner player</string>
+    <string name="disqualified_3mistakes">Disqualified after 3 mistakes</string>
+    <string name="add_player_history">"    Select from player history"</string>
+    <string name="go_setting">Go to setting</string>
+
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="foul">Foul</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="player_shuffle_changes">Players (order changes with shuffling)</string>
+    <string name="team_player_shuffle_changes">Team/Player Sorting/Delete</string>
+    <string name="select_teams">Select number of teams</string>
+
+    <string name="select_team_player_name">"  Team%1$d:TeamName"</string>
+    <string name="team_count">"Team%1$d"</string>
+    <string name="start_team">"%1$dTeam"</string>
+    <string name="team_name">Team:%1$s</string>
+
+    <string name="team_display">Team:%1$s</string>
+    <string name="win_point">Win points</string>
+    <string name="over_point">points returned when over</string>
+
+    <string name="game_result">Game Result</string>
+    <string name="game_nth_finished">Game %1$d finished</string>
+    <string name="draw">Draw</string>
+    <string name="winner_is">Winner is %1$s</string>
+    <string name="point_header">POINT</string>
+    <string name="total_header">TOTAL</string>
+    <string name="game_nth">Game %1$d</string>
+    <string name="game_nth_score">Game %1$d: %2$s</string>
+    <string name="result_game_count">Game %1$d: %2$s</string>
+
+    <string name="continue_game">Continue the game</string>
+    <string name="record_and_exit">Record and exit</string>
+    <string name="exit_without_record">Exit without record</string>
+    <string name="share_result">Share Result</string>
+
+    <string name="share_text_draw">Game %1$d finished!\nResult was a draw.</string>
+    <string name="share_text_winner">Game %1$d finished!\nWinner is %2$s!\n\n</string>
+</resources>
